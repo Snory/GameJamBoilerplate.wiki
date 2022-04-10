@@ -2,7 +2,11 @@
 
 ## Basic idea 
 
-The basic idea was to be able to react on changes in the world by listening to UnityEvents. I did not like the idea of having the StateMachine being huge class storing all the information necessary to transit between states. 
+The basic idea was to be able to react on changes in the world by listening to UnityEvents without a need to have every information stored in "StateMachineController". 
+
+Therefore you can raise UnityEvent with <StateEventArguments> which the StateMachine can react to by TransitTo(StateEventArguments) method. Transit to will take current state and check if transition is possible or not. If it is possible it will return new state to transit into.
+
+In the Update() method of StateMachine OnUpdate of state is called which futher call Actions to be done during the state.
 
 
 ## Technical solution
