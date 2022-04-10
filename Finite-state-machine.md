@@ -2,7 +2,7 @@
 
 ## Basic idea 
 
-The basic idea was to be able to react on changes in the world by listening to UnityEvents. I did not like the idea of having the StateMachine being huge class taking storing all the information necessary to transit between states. 
+The basic idea was to be able to react on changes in the world by listening to UnityEvents. I did not like the idea of having the StateMachine being huge class storing all the information necessary to transit between states. 
 
 
 ## Technical solution
