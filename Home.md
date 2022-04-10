@@ -1,1 +1,1 @@
-Welcome to the LudumDareTemplate wiki!
+In this wiki I will briefly describe solutions provided in the template. 
