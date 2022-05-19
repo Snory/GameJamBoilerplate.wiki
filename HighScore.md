@@ -1,6 +1,6 @@
 # HighScore
 ## What
-Solution to store high score between the sessions.
+Solution to store high score between a sessions.
 
 ### Rules
 1. Player can store multiple records with different score
