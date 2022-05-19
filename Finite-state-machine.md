@@ -1,15 +1,18 @@
 # Finite state machine
 
-## Basic idea 
+## What 
 
 The basic idea was to be able to react on changes in the world by listening to UnityEvents without a need to have every information stored in "StateMachineController". 
 
-Therefore you can raise UnityEvent with <StateEventArguments> to which tateMachine can react by TransitTo(StateEventArguments) method. Transit to will take current state and check if transition is possible or not. If it is possible it will return new state to transit into.
+## Why
 
-In the Update() method of StateMachine OnUpdate of state is called which futher call Actions to be done during the state.
+To raise UnityEvent with <StateEventArguments> to which stateMachine can react by TransitTo(StateEventArguments) method. 
 
+## How
 
-## Technical solution
+Transit takes a current state and check if a transition is possible or not. If it is possible it returns a new state to transit into.
+
+In the Update() method of StateMachine OnUpdate() of "State" is called which futher calls an Actions to be done during the state.
 
 Finite state machine is composed by:
 
