@@ -11,5 +11,10 @@ Solution to store high score between a sessions.
 2. It should work in WebGL
 3. It should generate code to reuse player name
 
+
 ## Why
 To engage player beat the "highest score"
+
+## How
+
+In order to work it is necessary to set API key in Edit > Project settings
