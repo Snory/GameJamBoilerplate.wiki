@@ -21,13 +21,13 @@ For example to raise general event "GameDataLoaded" while passing class GameData
 * Scriptable object from GeneralEvents - named it GameDataLoaded
 * Pass created scriptable object to the class which should raise the event
 * create class GameDataEventArgs which will inherit from EventArgs
-** inside the glass get attribute/property public GameData GameData;
+    * inside the glass get attribute/property public GameData GameData;
 * While raising event pass GameDataEventArgs in the Raise method
 * On class which should listen to the event create method which will take as param EventArgs 
-** then cast the param in the body of method to GameDavaEventArgs
+    * then cast the param in the body of method to GameDavaEventArgs
 * Add GeneralEventListener to the scene
-** add event GameDataLoaded as event to which is should listen
-** add listener and its method 
+    * add event GameDataLoaded as event to which is should listen
+    * add listener and its method 
 
 
 
